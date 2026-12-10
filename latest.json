@@ -1,32 +1,32 @@
 {
- "version": "1.6.2",
- "notes": "• Хрестик знову закриває програму (трей — лише якщо увімкнути в «Опції → Вікно»)\n• Програма менше гальмує: незмінена таблиця ТСН більше не розбирається заново кожні 5 хвилин, менше фонових оновлень екрана\n• При 100 % прозорості вікно звичайне (швидше, без артефактів); прозорість вмикається з перезапуском\n• Плавніша прокрутка",
+ "version": "1.6.3",
+ "notes": "• Виправлено прозорість: вікно більше не біле під час запуску, прозорість працює на всьому вікні\n• Перезапуск програми (оновлення, увімкнення прозорості) став значно швидшим",
  "page": "https://github.com/KirkRo/TSN-Hub-releases",
  "exe": {
-  "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.6.2/TSN-Hub.exe",
-  "sha256": "51a94e032568fac3117d981bcc4c9a223b448129421aeac51acc9309619f26ec",
-  "size": 5804032
+  "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.6.3/TSN-Hub.exe",
+  "sha256": "626e8befa620263ec68f2dc479abd9ec06d1b8ebf4a31b0ae48046215d305365",
+  "size": 5806080
  },
  "content_version": "2026-12-10",
  "content": {
   "helper.html": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.6.2/helper.html",
+   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.6.3/helper.html",
    "sha256": "60f0f9a0363d8a854b78ff46d57c03d39a1cf781f1cc221650860e2fc8b31c58"
   },
   "editor.html": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.6.2/editor.html",
+   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.6.3/editor.html",
    "sha256": "5560d128af54e35f4502be82c208251dcea500e57b4946d2afb50bf4a617a4d7"
   },
   "ai-config.json": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.6.2/ai-config.json",
+   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.6.3/ai-config.json",
    "sha256": "1bc64c7f6e7d0ccfb7e8c815e4db66b1566b33defbfc980ee8abe995898141af"
   },
   "rules.txt": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.6.2/rules.txt",
+   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.6.3/rules.txt",
    "sha256": "e7aaa5097fe524c49efaee32424a3f44836549f831669be9271e9045f5d38201"
   },
   "tsn_banner.jpg": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.6.2/tsn_banner.jpg",
+   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.6.3/tsn_banner.jpg",
    "sha256": "ef11a04e8d1544fc1aa15aad99c69a060798fa4491c60e347f138f1b55c48b1b"
   }
  }
