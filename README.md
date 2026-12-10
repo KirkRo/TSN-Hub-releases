@@ -4,8 +4,8 @@
 таймер інтервалу (п. 1.4 ПРО), міні-режим, онлайн-синхронізація таблиці ТСН і реєстру ЄДРЮО.
 
 ## Встановлення
-1. Відкрийте [останній реліз](https://github.com/KirkRo/TSN-Hub-releases/releases/latest).
-2. Завантажте **TSN-Hub-Setup.exe** і запустіть його.
+1. Завантажте **[TSN-Hub-Setup.exe](https://github.com/KirkRo/TSN-Hub-releases/raw/main/TSN-Hub-Setup.exe)** і запустіть його.
+2. Якщо Windows SmartScreen попередить про невідомого видавця: «Докладніше» → «Виконати однаково».
 3. Увійдіть: ім’я та прізвище персонажа + Static ID.
 
 Потрібен Microsoft Edge WebView2 Runtime (у Windows 10/11 зазвичай уже є).
@@ -14,7 +14,8 @@
 ## Оновлення
 Програма оновлюється сама: «Опції → Оновлення». Перевірка — при запуску й кожні 3 години,
 нова версія завантажується у фоні й перевіряється за SHA-256, потім програма пропонує перезапуск.
-Адреса для програми: `https://github.com/KirkRo/TSN-Hub-releases/releases/latest/download/latest.json`.
+Програма читає `latest.json` із цього репозиторію: `https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/latest.json`.
+Файли кожної версії лежать у папці `v<версія>/`.
 
 ## Авторські права
 © 2026 Kirk_ro. Усі права захищено. Умови використання — у файлі [LICENSE.txt](LICENSE.txt).
