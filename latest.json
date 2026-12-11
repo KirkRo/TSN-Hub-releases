@@ -1,32 +1,32 @@
 {
- "version": "1.7.1",
- "notes": "Статистика читає цифри планшета сама, за кольором і формою, без розпізнавання тексту Windows (у 1.7.0 на багатьох ПК воно було недоступне). Звіт цього тижня підтягується з вашої таблиці одразу після запуску. У звіт додається різниця між зчитуваннями, ручні виправлення в таблиці зберігаються. У колонці доказів посилання на останній знімок планшета з вашим ім'ям. Після оновлення оновіть код скрипта в таблиці: «Статистика», вкладка «Підключення».",
+ "version": "1.7.2",
+ "notes": "Виправлено #ERROR! у таблицях українською мовою: скрипт писав формули з комою замість крапки з комою. Новий код скрипта (версія 3) пише формули, що працюють у таблиці будь-якою мовою, а доказ вставляє як посилання в тексті. Оновіть код скрипта: «Статистика», вкладка «Підключення».",
  "page": "https://github.com/KirkRo/TSN-Hub-releases",
  "exe": {
-  "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.1/TSN-Hub.exe",
-  "sha256": "b6cde5f15f6339bc56b182ca028cdedc4e17028a5088c262230b15c8f927eef3",
-  "size": 6129664
+  "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.2/TSN-Hub.exe",
+  "sha256": "2f2f9db61b20c8725dad0322dd0dcd705860227d3df40fb141f65ade7ead16bd",
+  "size": 6133760
  },
  "content_version": "2026-12-11",
  "content": {
   "helper.html": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.1/helper.html",
+   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.2/helper.html",
    "sha256": "60f0f9a0363d8a854b78ff46d57c03d39a1cf781f1cc221650860e2fc8b31c58"
   },
   "editor.html": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.1/editor.html",
+   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.2/editor.html",
    "sha256": "5560d128af54e35f4502be82c208251dcea500e57b4946d2afb50bf4a617a4d7"
   },
   "ai-config.json": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.1/ai-config.json",
+   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.2/ai-config.json",
    "sha256": "1bc64c7f6e7d0ccfb7e8c815e4db66b1566b33defbfc980ee8abe995898141af"
   },
   "rules.txt": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.1/rules.txt",
+   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.2/rules.txt",
    "sha256": "e7aaa5097fe524c49efaee32424a3f44836549f831669be9271e9045f5d38201"
   },
   "tsn_banner.jpg": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.1/tsn_banner.jpg",
+   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.2/tsn_banner.jpg",
    "sha256": "ef11a04e8d1544fc1aa15aad99c69a060798fa4491c60e347f138f1b55c48b1b"
   }
  }
