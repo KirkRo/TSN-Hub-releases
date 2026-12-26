@@ -7,15 +7,15 @@
   "sha256": "8dc2cef96a0841004426a9f770046e55f61557cca06dc114b664497e2ab33770",
   "size": 6255104
  },
- "content_version": "2026-12-26-2",
+ "content_version": "2026-12-26-3",
  "content": {
   "helper.html": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.7/helper.html",
-   "sha256": "8d999ebfd09792fe910fff2aa37a467ecd8e7db243f3797f709c6777e2d3859c"
+   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/content/2026-12-26-3/helper.html",
+   "sha256": "51e04bbb07df3cd1744e6cc6498bd2716afa7f2834c89b8dd945e8e60e7f4282"
   },
   "editor.html": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/content/2026-12-26-2/editor.html",
-   "sha256": "36475719bd4dae921e7a8cc3929d713d36ee56cc77693341ebb923cbd5429b52"
+   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/content/2026-12-26-3/editor.html",
+   "sha256": "cca2c1032553abffab54162cbcef35c6f0073fae70dd98f886ea720780011b35"
   },
   "ai-config.json": {
    "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.7/ai-config.json",
