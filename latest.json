@@ -7,11 +7,11 @@
   "sha256": "8dc2cef96a0841004426a9f770046e55f61557cca06dc114b664497e2ab33770",
   "size": 6255104
  },
- "content_version": "2026-12-26-3",
+ "content_version": "2026-12-27",
  "content": {
   "helper.html": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/content/2026-12-26-3/helper.html",
-   "sha256": "51e04bbb07df3cd1744e6cc6498bd2716afa7f2834c89b8dd945e8e60e7f4282"
+   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/content/2026-12-27/helper.html",
+   "sha256": "6c82b467b298adb501f83cc76f96aed7eb4d3489929403abca12ce763e4fa614"
   },
   "editor.html": {
    "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/content/2026-12-26-3/editor.html",
