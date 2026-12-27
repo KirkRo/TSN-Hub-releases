@@ -1,32 +1,32 @@
 {
- "version": "1.7.9",
- "notes": "Статистика: зроблене в неділю після подачі (17:00) пишеться в наступний звіт окремим рядком з двома скринами — момент подачі і кінець дня; рядок тижня дорівнює лічильнику планшета; без зчитування в неділю до 17:00 нічого не переноситься. Потрібен новий код скрипта таблиці (версія 6).",
+ "version": "1.8.0",
+ "notes": "Налаштування › ШІ Claude: покрокова інструкція, як отримати ключ Claude API, і кнопка «Відкрити сторінку ключів».",
  "page": "https://github.com/KirkRo/TSN-Hub-releases",
  "exe": {
-  "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.9/TSN-Hub.exe",
-  "sha256": "c5aebabb542010696589bec80bfc974d6d1ec7b9a498bdae948a3ac4fbe3f9f6",
+  "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.8.0/TSN-Hub.exe",
+  "sha256": "00a97ef7e4a15c7a733065593d2fbc515a4cfb9ca3d4d68918ab50d6000a86d3",
   "size": 6363136
  },
  "content_version": "2026-12-27-3",
  "content": {
   "helper.html": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.9/helper.html",
+   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.8.0/helper.html",
    "sha256": "7ab7dc2017c2649945f9019b221cdb121e94ae60f664310ec0e9d2d1b23b1fd0"
   },
   "editor.html": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.9/editor.html",
+   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.8.0/editor.html",
    "sha256": "a1aef59168ea5fa9b403d0396a4d637a3af604e4238806f10cd3564f37083afb"
   },
   "ai-config.json": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.9/ai-config.json",
+   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.8.0/ai-config.json",
    "sha256": "cb6871694b3ce2525ed55c729e765f29d47763e2afa61cdef756bbd1b5fe4200"
   },
   "rules.txt": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.9/rules.txt",
+   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.8.0/rules.txt",
    "sha256": "2629b0680d7a6efb214e3baf63a462a53d2ccd580e3a1c1f3d0e6c1d849d583d"
   },
   "tsn_banner.jpg": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.9/tsn_banner.jpg",
+   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.8.0/tsn_banner.jpg",
    "sha256": "ef11a04e8d1544fc1aa15aad99c69a060798fa4491c60e347f138f1b55c48b1b"
   }
  }
