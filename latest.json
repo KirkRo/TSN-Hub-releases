@@ -1,33 +1,33 @@
 {
- "version": "1.7.7",
- "notes": "Помічник за таблицею шаблонів від 26.12. Полювання: шкури, м'ясо («м'ясо Зайця»), мисливська зброя й ножі зі списку таблиці, бінокль. Морські скарби (Перлова мушля, Срібна ложка, Малий якір та інші), буй-підйомник, магнітола, дошки, рація, дрон, сонар, мотлох. Авто: «з вінілом №Х», вініл окремо, «Ялинка на дах», нові диски, машини й човни. Бізнес: автосервіси, автомийки, заправка для човнів, авіазаправка, СТО, мисливський і риболовний магазини, «Продам банкомат №Х в районі Y». Робота: «Працевлаштуюся працівником в компанію \"Назва\"». ЄДРЮО: нові реєстрації без статусу в реєстрі більше не вважаються відсутніми. Хто оновлюється з 1.7.5: потрібен код скрипта таблиці версії 5 («Статистика», вкладка «Підключення»).",
- "page": "https://github.com/KirkRo/TSN-Hub-releases",
- "exe": {
-  "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.7/TSN-Hub.exe",
-  "sha256": "8dc2cef96a0841004426a9f770046e55f61557cca06dc114b664497e2ab33770",
-  "size": 6255104
- },
- "content_version": "2026-12-27-2",
- "content": {
-  "helper.html": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/content/2026-12-27-2/helper.html",
-   "sha256": "a53d68caf372d952348b4c3f0fbc618f068efebecf5aa0939eda7ac2d0b6847b"
+  "version": "1.7.7",
+  "notes": "Помічник за таблицею шаблонів від 26.12. Полювання: шкури, м'ясо («м'ясо Зайця»), мисливська зброя й ножі зі списку таблиці, бінокль. Морські скарби (Перлова мушля, Срібна ложка, Малий якір та інші), буй-підйомник, магнітола, дошки, рація, дрон, сонар, мотлох. Авто: «з вінілом №Х», вініл окремо, «Ялинка на дах», нові диски, машини й човни. Бізнес: автосервіси, автомийки, заправка для човнів, авіазаправка, СТО, мисливський і риболовний магазини, «Продам банкомат №Х в районі Y». Робота: «Працевлаштуюся працівником в компанію \"Назва\"». ЄДРЮО: нові реєстрації без статусу в реєстрі більше не вважаються відсутніми. Хто оновлюється з 1.7.5: потрібен код скрипта таблиці версії 5 («Статистика», вкладка «Підключення»).",
+  "page": "https://github.com/KirkRo/TSN-Hub-releases",
+  "exe": {
+    "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.7/TSN-Hub.exe",
+    "sha256": "8dc2cef96a0841004426a9f770046e55f61557cca06dc114b664497e2ab33770",
+    "size": 6255104
   },
-  "editor.html": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/content/2026-12-26-3/editor.html",
-   "sha256": "cca2c1032553abffab54162cbcef35c6f0073fae70dd98f886ea720780011b35"
-  },
-  "ai-config.json": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.7/ai-config.json",
-   "sha256": "b01cde9b88f91007756a4fb901f3f4a418c7c3b2ef45669d6c8605408b3208e3"
-  },
-  "rules.txt": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.7/rules.txt",
-   "sha256": "e7aaa5097fe524c49efaee32424a3f44836549f831669be9271e9045f5d38201"
-  },
-  "tsn_banner.jpg": {
-   "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.7/tsn_banner.jpg",
-   "sha256": "ef11a04e8d1544fc1aa15aad99c69a060798fa4491c60e347f138f1b55c48b1b"
+  "content_version": "2026-12-27-3",
+  "content": {
+    "helper.html": {
+      "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/content/2026-12-27-3/helper.html",
+      "sha256": "7ab7dc2017c2649945f9019b221cdb121e94ae60f664310ec0e9d2d1b23b1fd0"
+    },
+    "editor.html": {
+      "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/content/2026-12-27-3/editor.html",
+      "sha256": "a1aef59168ea5fa9b403d0396a4d637a3af604e4238806f10cd3564f37083afb"
+    },
+    "ai-config.json": {
+      "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/content/2026-12-27-3/ai-config.json",
+      "sha256": "cb6871694b3ce2525ed55c729e765f29d47763e2afa61cdef756bbd1b5fe4200"
+    },
+    "rules.txt": {
+      "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/content/2026-12-27-3/rules.txt",
+      "sha256": "2629b0680d7a6efb214e3baf63a462a53d2ccd580e3a1c1f3d0e6c1d849d583d"
+    },
+    "tsn_banner.jpg": {
+      "url": "https://raw.githubusercontent.com/KirkRo/TSN-Hub-releases/main/v1.7.7/tsn_banner.jpg",
+      "sha256": "ef11a04e8d1544fc1aa15aad99c69a060798fa4491c60e347f138f1b55c48b1b"
+    }
   }
- }
 }
